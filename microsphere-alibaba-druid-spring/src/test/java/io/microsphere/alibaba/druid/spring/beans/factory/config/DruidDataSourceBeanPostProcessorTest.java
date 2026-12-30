@@ -27,7 +27,7 @@ import org.springframework.test.context.junit.jupiter.SpringExtension;
 /**
  * {@link DruidDataSourceBeanPostProcessor} Test
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see DruidDataSourceBeanPostProcessor
  * @since 1.0.0
  */

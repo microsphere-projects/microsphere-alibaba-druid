@@ -25,7 +25,6 @@ import org.springframework.beans.factory.BeanFactory;
 import org.springframework.beans.factory.BeanFactoryAware;
 
 import java.util.ArrayList;
-import java.util.Arrays;
 import java.util.LinkedHashSet;
 import java.util.List;
 import java.util.Set;
@@ -34,6 +33,7 @@ import static io.microsphere.logging.LoggerFactory.getLogger;
 import static io.microsphere.spring.beans.BeanUtils.getSortedBeans;
 import static io.microsphere.util.ArrayUtils.arrayToString;
 import static io.microsphere.util.ArrayUtils.of;
+import static java.util.Arrays.copyOf;
 import static org.springframework.core.annotation.AnnotationAwareOrderComparator.sort;
 
 /**
@@ -54,7 +54,7 @@ import static org.springframework.core.annotation.AnnotationAwareOrderComparator
  *   // before initialization.
  * }</pre>
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see DruidDataSource
  * @since 1.0.0
  */
@@ -100,9 +100,9 @@ public class DruidDataSourceBeanPostProcessor extends GenericBeanPostProcessorAd
      */
     public DruidDataSourceBeanPostProcessor(Class<? extends Filter>[] filterBeanClasses) {
         this.filterBeanClasses = filterBeanClasses == null ? of(Filter.class)
-                : Arrays.copyOf(filterBeanClasses, filterBeanClasses.length);
+                : copyOf(filterBeanClasses, filterBeanClasses.length);
         if (logger.isTraceEnabled()) {
-            logger.trace("The classes of Filter Bean to be added : {}", arrayToString(filterBeanClasses));
+            logger.trace("The classes of Filter Bean to be added : {}", arrayToString(this.filterBeanClasses));
         }
     }
 

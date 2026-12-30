@@ -34,7 +34,7 @@ import static io.microsphere.nio.charset.CharsetUtils.DEFAULT_CHARSET;
 import static io.microsphere.util.ClassLoaderUtils.getResource;
 
 /**
- * The utils class of Alibaba Druid Test.
+ * The utility class for Alibaba Druid tests.
  *
  * <h3>Example Usage</h3>
  * <pre>{@code
@@ -111,7 +111,7 @@ public abstract class AlibabaDruidTestUtils {
         final Properties properties;
         URL resource = getResource(resourceName);
         if (resource == null) {
-            throw new IOException("The properties resource '" + resourceName + "' can not be found in classpath");
+            throw new IOException("The properties resource '" + resourceName + "' cannot be found on the classpath");
         }
         try (InputStream inputStream = resource.openStream()) {
             properties = properties(copyToString(inputStream, DEFAULT_CHARSET));
@@ -181,7 +181,7 @@ public abstract class AlibabaDruidTestUtils {
     }
 
     /**
-     * Build {@link DruidDataSource} from the {@link #getDefaultProperties()}
+     * Build {@link DruidDataSource} from the given {@link Properties}
      *
      * <h3>Example Usage</h3>
      * <pre>{@code
@@ -193,7 +193,7 @@ public abstract class AlibabaDruidTestUtils {
      *
      * @param properties {@link Properties}
      * @return {@link DruidDataSource}
-     * @throws RuntimeException if any I/O error or {@link NullPointerException}
+     * @throws NullPointerException if {@code properties} is {@code null}
      */
     @Nonnull
     public static DruidDataSource buildDruidDataSource(Properties properties) {

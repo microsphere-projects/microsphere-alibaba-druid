@@ -61,9 +61,9 @@ public @interface AlibabaDruidTest {
      * )
      * class MyTest {
      * }
-     * }</prev>
+     * }</pre>
      * <p>
-     * Current method can override the properties defined in {@link #propertiesResource()}.
+     * Properties defined by this method override those defined in {@link #propertiesResource()}.
      * </p>
      *
      * @return empty array as default

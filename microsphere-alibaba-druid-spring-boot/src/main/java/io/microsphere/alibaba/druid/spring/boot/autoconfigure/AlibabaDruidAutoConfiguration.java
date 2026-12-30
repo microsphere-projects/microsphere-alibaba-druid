@@ -44,7 +44,7 @@ import static org.springframework.boot.jdbc.DataSourceUnwrapper.unwrap;
  *   # a DataSourcePoolMetadataProvider automatically when DruidDataSource is on the classpath.
  * }</pre>
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see AlibabaDruidProperties
  * @since 1.0.0
  */

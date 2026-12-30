@@ -46,7 +46,7 @@ import static io.microsphere.util.ServiceLoaderUtils.getServiceClasses;
  *   // AlibabaDruidRegistrar registers DruidDataSourceBeanPostProcessor with the given filter classes
  * }</pre>
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see EnableAlibabaDruid
  * @see AnnotatedBeanCapableImportBeanDefinitionRegistrar
  * @see ImportBeanDefinitionRegistrar
@@ -87,7 +87,7 @@ class AlibabaDruidRegistrar extends AnnotatedBeanCapableImportBeanDefinitionRegi
             Set<? extends Class<? extends Filter>> serviceClasses = getServiceClasses(filterClass, classLoader);
             for (Class<? extends Filter> serviceClass : serviceClasses) {
                 if (serviceClass.isAnnotationPresent(AutoLoad.class)) {
-                    // Any filter class annotated @AutoLoad will be added into DruidDataSource automatically,
+                    // Any filter class annotated with @AutoLoad will be added into DruidDataSource automatically,
                     // so it will be ignored here.
                     continue;
                 }
