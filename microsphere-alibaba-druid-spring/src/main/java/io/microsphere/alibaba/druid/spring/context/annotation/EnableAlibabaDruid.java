@@ -35,7 +35,8 @@ import static java.lang.annotation.RetentionPolicy.RUNTIME;
  * The Spring annotation enables the features of Alibaba Druid.
  * <p>
  * The {@link Filter} implementations will be initialized and added into {@link DruidDataSource} if they are defined in
- * Spring Factories config {@code META-INF/spring.factories}.
+ * the configured {@link #sources() sources}, such as the Spring BeanFactory, Spring Factories config
+ * {@code META-INF/spring.factories}, or the Java Service Provider config.
  *
  * <h3>Example Usage</h3>
  * <pre>{@code
@@ -53,7 +54,7 @@ import static java.lang.annotation.RetentionPolicy.RUNTIME;
  *   }
  * }</pre>
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see AlibabaDruidRegistrar
  * @since 1.0.0
  */

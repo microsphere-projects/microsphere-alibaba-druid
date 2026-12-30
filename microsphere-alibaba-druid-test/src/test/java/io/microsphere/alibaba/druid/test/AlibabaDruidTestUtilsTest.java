@@ -41,7 +41,7 @@ import static org.junit.jupiter.api.Assertions.assertThrows;
 class AlibabaDruidTestUtilsTest {
 
     @Test
-    void testConstans() {
+    void testConstants() {
         assertEquals("META-INF/druid/h2.properties", H2_PROPERTIES_RESOURCE);
         assertEquals("META-INF/druid/h2.properties", DEFAULT_PROPERTIES_RESOURCE);
         assertEquals("com.alibaba.druid.", PACKAGE_NAME_PREFIX);

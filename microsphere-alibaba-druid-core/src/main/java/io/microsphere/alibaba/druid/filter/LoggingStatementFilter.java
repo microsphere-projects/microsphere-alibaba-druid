@@ -41,7 +41,7 @@ import com.alibaba.druid.proxy.jdbc.StatementProxy;
  * sensitive data) is logged at DEBUG/TRACE level. Ensure the log level is configured
  * appropriately in production environments.
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see AbstractStatementFilter
  * @see StatementProxy
  * @see Filter
@@ -65,7 +65,7 @@ public class LoggingStatementFilter extends AbstractStatementFilter {
     @Override
     protected void beforeExecute(StatementProxy statement, String resourceName) throws Throwable {
         if (logger.isDebugEnabled()) {
-            logger.debug("beforeExecute(statement : {} , resource name : '{}') : {}", statement.getLastExecuteSql(), resourceName);
+            logger.debug("beforeExecute(statement : {} , resource name : '{}')", statement.getLastExecuteSql(), resourceName);
         }
     }
 

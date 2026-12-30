@@ -40,7 +40,7 @@ import org.springframework.boot.jdbc.metadata.DataSourcePoolMetadata;
  *   }
  * }</pre>
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see DataSourcePoolMetadata
  * @see DruidDataSource
  * @since 1.0.0
@@ -78,7 +78,7 @@ public class DruidDataSourcePoolMetadata implements DataSourcePoolMetadata {
      *   // usage == 0.0f when no connections are active
      * }</pre>
      *
-     * @return the pool usage ratio, or {@code null} if the max pool size is not positive
+     * @return the pool usage ratio, between {@code 0.0f} and {@code 1.0f}
      */
     @Override
     public Float getUsage() {

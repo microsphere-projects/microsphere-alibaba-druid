@@ -52,7 +52,7 @@ import static java.lang.Integer.parseInt;
 import static java.lang.System.getProperty;
 
 /**
- * Abstract template class of Druid's {@link Filter} intercepts {@link StatementProxy}.
+ * An abstract template class of Druid's {@link Filter} that intercepts {@link StatementProxy}.
  * <p>
  * The implementation class has two scenarios mainly:
  * <ul>
@@ -86,7 +86,7 @@ import static java.lang.System.getProperty;
  *   dataSource.init();
  * }</pre>
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see Filter
  * @see FilterAdapter
  * @see StatementProxy
@@ -254,7 +254,7 @@ public abstract class AbstractStatementFilter extends FilterAdapter {
     }
 
     /**
-     * Execute before call of intercepted method.
+     * Executed before the intercepted method is called.
      *
      * @param statement    {@link StatementProxy}
      * @param resourceName the resource name
@@ -263,12 +263,12 @@ public abstract class AbstractStatementFilter extends FilterAdapter {
     protected abstract void beforeExecute(StatementProxy statement, String resourceName) throws Throwable;
 
     /**
-     * Execute after call of intercepted method.
+     * Executed after the intercepted method is called.
      *
      * @param statement    {@link StatementProxy}
      * @param resourceName the resource name
-     * @param result       the result of intercepted method
-     * @param failure      the failure of intercepted method
+     * @param result       the result of the intercepted method
+     * @param failure      the failure thrown by the intercepted method, or {@code null}
      */
     protected abstract void afterExecute(StatementProxy statement, String resourceName, Object result, Throwable failure);
 

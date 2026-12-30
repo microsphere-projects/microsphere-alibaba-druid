@@ -29,7 +29,7 @@ import static io.microsphere.spring.beans.BeanSource.SPRING_FACTORIES;
 /**
  * {@link EnableAlibabaDruid} Test
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see EnableAlibabaDruid
  * @since 1.0.0
  */

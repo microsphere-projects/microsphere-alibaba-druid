@@ -39,7 +39,7 @@ import static org.springframework.boot.test.context.SpringBootTest.WebEnvironmen
 /**
  * {@link AlibabaDruidCloudAutoConfiguration} Integration Test
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see AlibabaDruidCloudAutoConfiguration
  * @since 1.0.0
  */
@@ -66,10 +66,10 @@ public class AlibabaDruidCloudAutoConfigurationIntegrationTest extends AbstractD
     @Test
     public void test() {
         assertTrue(this.hasFeaturesMap.size() > 0);
-        HasFeatures hadFeatures = this.hasFeaturesMap.get("microsphere-alibaba-druid-core.features");
-        assertNotNull(hadFeatures);
+        HasFeatures hasFeatures = this.hasFeaturesMap.get("microsphere-alibaba-druid-core.features");
+        assertNotNull(hasFeatures);
 
-        List<NamedFeature> namedFeatures = hadFeatures.getNamedFeatures();
+        List<NamedFeature> namedFeatures = hasFeatures.getNamedFeatures();
         assertEquals(2, namedFeatures.size());
 
         assertNamedFeature(namedFeatures, 0, "microsphere-alibaba-druid-core:DruidDataSource", DruidDataSource.class);

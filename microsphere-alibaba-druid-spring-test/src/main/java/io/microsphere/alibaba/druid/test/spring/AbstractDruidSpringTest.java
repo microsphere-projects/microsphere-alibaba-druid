@@ -40,7 +40,7 @@ import javax.sql.DataSource;
  *   }
  * }</pre>
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see DataSource
  * @see DruidDataSource
  * @since 1.0.0
