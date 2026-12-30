@@ -33,7 +33,7 @@ import static io.microsphere.constants.SymbolConstants.DOT;
  *   // prefix == "microsphere.alibaba.druid"
  * }</pre>
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see io.microsphere.constants.PropertyConstants
  * @since 1.0.0
  */

@@ -30,8 +30,9 @@ import static java.lang.annotation.ElementType.PARAMETER;
 import static java.lang.annotation.RetentionPolicy.RUNTIME;
 
 /**
- * annotation is used in conjunction with the {@link AlibabaDruidTest} annotation to inject one of
- * Alibaba Druid's runtime component into test class fields or method parameters, the injection supports are as below:
+ * The {@link AlibabaDruidRuntime} annotation is used in conjunction with the {@link AlibabaDruidTest} annotation to
+ * inject one of Alibaba Druid's runtime components into test class fields or method parameters. The supported
+ * injection targets are as below:
  *
  * <table>
  *     <tr>

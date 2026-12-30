@@ -32,7 +32,7 @@ import io.microsphere.alibaba.druid.spring.boot.condition.ConditionalOnAlibabaDr
  *   # Druid features. It currently registers no additional beans.
  * }</pre>
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see AlibabaDruidProperties
  * @since 1.0.0
  */

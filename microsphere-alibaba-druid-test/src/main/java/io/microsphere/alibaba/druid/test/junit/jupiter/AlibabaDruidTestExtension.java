@@ -219,8 +219,8 @@ class AlibabaDruidTestExtension implements BeforeAllCallback, AfterAllCallback, 
     static DruidDataSource buildDruidDataSource(AlibabaDruidTest alibabaDruidTest) throws SQLException, IOException {
         String propertiesResource = alibabaDruidTest.propertiesResource();
         Properties properties = loadProperties(propertiesResource);
-        Properties overridenProperties = loadProperties(alibabaDruidTest.properties());
-        properties.putAll(overridenProperties);
+        Properties overriddenProperties = loadProperties(alibabaDruidTest.properties());
+        properties.putAll(overriddenProperties);
         DruidDataSource druidDataSource = new DruidDataSource();
         druidDataSource.configFromProperties(properties);
         druidDataSource.init();
@@ -323,7 +323,7 @@ class AlibabaDruidTestExtension implements BeforeAllCallback, AfterAllCallback, 
     }
 
     /**
-     * Check whether the given class is an Alibaba Druid class — either assignable from
+     * Check whether the given class is an Alibaba Druid class — either a subtype of
      * {@link DataSource} or whose type name starts with the Alibaba Druid package prefix.
      *
      * <h3>Example Usage</h3>
@@ -375,8 +375,11 @@ class AlibabaDruidTestExtension implements BeforeAllCallback, AfterAllCallback, 
      */
     static AlibabaDruidTest getAlibabaDruidTest(Class<?> testClass) {
         AlibabaDruidTest alibabaDruidTest = testClass.getAnnotation(AlibabaDruidTest.class);
-        if (alibabaDruidTest == null) {
+        while (alibabaDruidTest == null) {
             testClass = testClass.getEnclosingClass();
+            if (testClass == null) {
+                break;
+            }
             alibabaDruidTest = testClass.getAnnotation(AlibabaDruidTest.class);
         }
         return alibabaDruidTest;

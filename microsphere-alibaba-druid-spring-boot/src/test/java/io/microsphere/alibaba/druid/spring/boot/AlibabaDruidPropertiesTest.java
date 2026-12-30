@@ -17,7 +17,7 @@
 
 package io.microsphere.alibaba.druid.spring.boot;
 
-import io.microsphere.alibaba.druid.spring.boot.AlibabaDruidProperties.Filter;
+import com.alibaba.druid.filter.Filter;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 
@@ -54,15 +54,15 @@ class AlibabaDruidPropertiesTest {
 
         assertNotNull(this.alibabaDruidProperties.getFilter());
 
-        Filter filter = new Filter();
+        AlibabaDruidProperties.Filter filter = new AlibabaDruidProperties.Filter();
         this.alibabaDruidProperties.setFilter(filter);
         assertSame(filter, this.alibabaDruidProperties.getFilter());
 
         assertTrue(isNotEmpty(filter.getClasses()));
 
-        filter.setClasses(ofArray(com.alibaba.druid.filter.Filter.class));
+        filter.setClasses(ofArray(Filter.class));
         assertSame(filter, this.alibabaDruidProperties.getFilter());
 
-        assertArrayEquals(ofArray(com.alibaba.druid.filter.Filter.class), filter.getClasses());
+        assertArrayEquals(ofArray(Filter.class), filter.getClasses());
     }
 }

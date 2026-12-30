@@ -28,7 +28,7 @@ import static java.lang.annotation.RetentionPolicy.RUNTIME;
 
 /**
  * The {@link ConditionalOnProperty @ConditionalOnProperty} variant for Alibaba Druid :
- * "microsphere.alibaba.druid.enabled" .
+ * "microsphere.alibaba.druid.enabled".
  *
  * <h3>Example Usage</h3>
  * <pre>{@code
@@ -40,7 +40,7 @@ import static java.lang.annotation.RetentionPolicy.RUNTIME;
  *   }
  * }</pre>
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see ConditionalOnProperty
  * @since 1.0.0
  */

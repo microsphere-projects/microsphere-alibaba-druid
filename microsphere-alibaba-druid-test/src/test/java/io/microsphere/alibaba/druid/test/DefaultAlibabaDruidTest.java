@@ -19,7 +19,7 @@ package io.microsphere.alibaba.druid.test;
 /**
  * {@link AbstractAlibabaDruidTest} Test
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see AbstractAlibabaDruidTest
  * @since 1.0.0
  */

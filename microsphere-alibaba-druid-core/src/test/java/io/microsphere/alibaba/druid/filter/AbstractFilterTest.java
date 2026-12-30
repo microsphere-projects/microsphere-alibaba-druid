@@ -23,7 +23,7 @@ import io.microsphere.alibaba.druid.test.AbstractAlibabaDruidTest;
 /**
  * Abstract {@link Filter} Test
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see Filter
  * @since 1.0.0
  */

@@ -16,6 +16,7 @@
  */
 package io.microsphere.alibaba.druid.spring.boot.autoconfigure;
 
+import com.alibaba.druid.filter.Filter;
 import io.microsphere.alibaba.druid.filter.LoggingStatementFilter;
 import io.microsphere.alibaba.druid.spring.boot.AlibabaDruidProperties;
 import io.microsphere.alibaba.druid.spring.boot.metadata.DruidDataSourcePoolMetadata;
@@ -39,7 +40,7 @@ import static org.springframework.boot.test.context.SpringBootTest.WebEnvironmen
 /**
  * {@link AlibabaDruidAutoConfiguration} Integration Test
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see AlibabaDruidAutoConfiguration
  * @since 1.0.0
  */
@@ -78,7 +79,7 @@ public class AlibabaDruidAutoConfigurationIntegrationTest extends AbstractDruidS
         AlibabaDruidProperties.Filter filter = alibabaDruidProperties.getFilter();
         assertNotNull(filter);
 
-        Class<? extends com.alibaba.druid.filter.Filter>[] classes = filter.getClasses();
+        Class<? extends Filter>[] classes = filter.getClasses();
         assertNotNull(classes);
         assertArrayEquals(of(LoggingStatementFilter.class), classes);
 
