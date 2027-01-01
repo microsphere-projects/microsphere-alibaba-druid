@@ -17,7 +17,6 @@
 
 package io.microsphere.alibaba.druid.spring.cloud.autoconfigure;
 
-
 import com.alibaba.druid.pool.DruidDataSource;
 import io.microsphere.spring.boot.test.AutoConfigurationTest;
 import org.springframework.boot.test.context.SpringBootTest;

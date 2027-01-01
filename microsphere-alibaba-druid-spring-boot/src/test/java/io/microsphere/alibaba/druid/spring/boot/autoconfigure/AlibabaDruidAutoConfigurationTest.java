@@ -17,7 +17,6 @@
 
 package io.microsphere.alibaba.druid.spring.boot.autoconfigure;
 
-
 import com.alibaba.druid.pool.DruidDataSource;
 import io.microsphere.alibaba.druid.spring.beans.factory.config.DruidDataSourceBeanPostProcessor;
 import io.microsphere.spring.boot.test.AutoConfigurationTest;
