@@ -80,8 +80,7 @@ public @interface AlibabaDruidTest {
      * @AlibabaDruidTest(propertiesResource="/META-INF/druid/h2.properties")
      * class MyTest {
      * }
-     * }
-     * </pre>
+     * }</pre>
      * <p>
      * The content of resource "/META-INF/druid/h2.properties" :
      * <pre>{@code
@@ -109,7 +108,7 @@ public @interface AlibabaDruidTest {
      *      "wall"
      *    }
      * )
-     * </pre>
+     * }</pre>
      *
      * @return empty array as default
      * @see DruidDataSource#setFilters(String)
